@@ -1,0 +1,26 @@
+version: "0.2"
+language: en
+words:
+  - adisbladis
+  - cmsis
+  - direnv
+  - dont
+  - eabi
+  - fileset
+  - gperf
+  - hosttools
+  - kakkun
+  - nixfmt
+  - nixos
+  - nixpkgs
+  - numtide
+  - pkgs
+  - printk
+  - riscv
+  - stdenv
+  - treefmt
+  - zephyrproject
+ignorePaths:
+  - "*.lock"
+  - .gitignore
+  - west2nix.toml

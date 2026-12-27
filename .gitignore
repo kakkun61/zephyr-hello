@@ -1,0 +1,6 @@
+/.direnv/
+/.zephyr/
+/build/
+/result
+/.west/*
+!/.west/config

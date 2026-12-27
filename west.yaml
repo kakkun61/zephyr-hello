@@ -1,0 +1,15 @@
+manifest:
+  remotes:
+    - name: zephyrproject-rtos
+      url-base: https://github.com/zephyrproject-rtos
+  projects:
+    - name: zephyr
+      remote: zephyrproject-rtos
+      revision: v4.5.1
+      clone-depth: 1
+      import:
+        # zephyr 自身も含めて .zephyr/ 以下に置く
+        path-prefix: .zephyr
+        # 必要なモジュールだけを取得する。ボードを変えるときは対応する HAL を足す
+        name-allowlist:
+          - cmsis_6
